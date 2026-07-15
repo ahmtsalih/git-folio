@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Build & Paketleme
+dist/
+build/
+*.egg-info/
+
+# Sistem Çıktıları
+*_analiz_raporu.md
